@@ -10,6 +10,7 @@ Textos para colar no assistente **Submit to Forge** do ODC Portal. O Forge pede:
 | Licença | MIT (indicar na submissão; sem indicação vale BSD-3-Clause pelos [Repository Terms §3.5](https://www.outsystems.com/legal/repository-terms-of-use)) |
 | Contato | suporte@signdocs.com.br |
 | Site / docs | https://signdocs.com.br · https://docs.signdocs.com.br |
+| Código-fonte | https://github.com/signdocsbrasil/signdocsbrasil-outsystems |
 
 ---
 
