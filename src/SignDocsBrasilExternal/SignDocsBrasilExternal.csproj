@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(SignDocsTargetFramework)</TargetFramework>
+    <AssemblyName>SignDocsBrasilExternal</AssemblyName>
+    <RootNamespace>SignDocsBrasil.OutSystems</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- No deps.json-sensitive tricks, no dynamic loading: ODC loads the library as an isolated plugin. -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OutSystems.ExternalLibraries.SDK" Version="1.7.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Referenced by IconResourceName as "SignDocsBrasil.OutSystems.resources.signdocs.png". -->
+    <EmbeddedResource Include="resources/signdocs.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="SignDocsBrasilExternal.Tests" />
+  </ItemGroup>
+
+</Project>

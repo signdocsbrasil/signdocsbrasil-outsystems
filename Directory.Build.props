@@ -1,0 +1,19 @@
+<Project>
+  <!--
+    ODC custom code support for .NET 8 ended on 2026-11-10; uploads must target .NET 10
+    (https://extranetprdintegrations.outsystems.net/Documentation_API/rest/getContentMarkdown/doc?Guid=02427545-b80a-4624-8de6-68e6e38efa6b).
+    MSBuild 18+ ships with the .NET 10 SDK, so it builds net10.0. An older SDK (8.x) falls
+    back to net8.0, which is only useful for running the unit tests locally: such a package
+    is NOT accepted by ODC any more. Override with -p:SignDocsTargetFramework=netX.0.
+  -->
+  <PropertyGroup>
+    <SignDocsTargetFramework Condition="'$(SignDocsTargetFramework)' == '' And $([MSBuild]::VersionGreaterThanOrEquals('$(MSBuildVersion)', '18.0'))">net10.0</SignDocsTargetFramework>
+    <SignDocsTargetFramework Condition="'$(SignDocsTargetFramework)' == ''">net8.0</SignDocsTargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.0</Version>
+    <Authors>SignDocs Brasil</Authors>
+    <Copyright>Copyright (c) 2026 SignDocs Brasil</Copyright>
+  </PropertyGroup>
+</Project>
